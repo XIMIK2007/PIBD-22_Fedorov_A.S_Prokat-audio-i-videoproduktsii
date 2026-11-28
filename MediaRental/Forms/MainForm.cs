@@ -21,6 +21,9 @@ public partial class MainForm : Form
     private void menuConsultants_Click(object? sender, EventArgs e) => OpenForm<ConsultantsForm>();
     private void menuRentals_Click(object? sender, EventArgs e) => OpenForm<RentalsForm>();
     private void menuRentalReturns_Click(object? sender, EventArgs e) => OpenForm<RentalReturnsForm>();
+    private void menuReferenceReport_Click(object? sender, EventArgs e) => OpenForm<ReferenceReportForm>();
+    private void menuOperationsReport_Click(object? sender, EventArgs e) => OpenForm<OperationsReportForm>();
+    private void menuChartReport_Click(object? sender, EventArgs e) => OpenForm<RentalChartReportForm>();
 
     private void labelWelcome_Click(object sender, EventArgs e)
     {
