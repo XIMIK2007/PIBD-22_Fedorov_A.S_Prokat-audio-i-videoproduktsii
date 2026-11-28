@@ -24,6 +24,9 @@ partial class MainForm
         menuRentals = new ToolStripMenuItem();
         menuRentalReturns = new ToolStripMenuItem();
         menuReports = new ToolStripMenuItem();
+        menuReferenceReport = new ToolStripMenuItem();
+        menuOperationsReport = new ToolStripMenuItem();
+        menuChartReport = new ToolStripMenuItem();
         labelWelcome = new Label();
         menuMain.SuspendLayout();
         SuspendLayout();
@@ -90,6 +93,16 @@ partial class MainForm
         menuReports.Name = "menuReports";
         menuReports.Size = new Size(60, 20);
         menuReports.Text = "Отчёты";
+        menuReports.DropDownItems.AddRange(new ToolStripItem[] { menuReferenceReport, menuOperationsReport, menuChartReport });
+        menuReferenceReport.Name = "menuReferenceReport";
+        menuReferenceReport.Text = "Справочники в Word";
+        menuReferenceReport.Click += menuReferenceReport_Click;
+        menuOperationsReport.Name = "menuOperationsReport";
+        menuOperationsReport.Text = "Операции в Excel";
+        menuOperationsReport.Click += menuOperationsReport_Click;
+        menuChartReport.Name = "menuChartReport";
+        menuChartReport.Text = "Диаграмма в PDF";
+        menuChartReport.Click += menuChartReport_Click;
         // 
         // labelWelcome
         // 
@@ -125,6 +138,9 @@ partial class MainForm
     private ToolStripMenuItem menuReferences;
     private ToolStripMenuItem menuOperations;
     private ToolStripMenuItem menuReports;
+    private ToolStripMenuItem menuReferenceReport;
+    private ToolStripMenuItem menuOperationsReport;
+    private ToolStripMenuItem menuChartReport;
     private ToolStripMenuItem menuProducts;
     private ToolStripMenuItem menuClients;
     private ToolStripMenuItem menuConsultants;
