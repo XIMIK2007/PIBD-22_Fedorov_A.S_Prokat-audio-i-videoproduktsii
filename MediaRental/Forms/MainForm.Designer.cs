@@ -114,7 +114,6 @@ partial class MainForm
         labelWelcome.Size = new Size(928, 526);
         labelWelcome.TabIndex = 0;
         labelWelcome.Text = "Прокат аудио- и видеопродукции\n\nВыберите раздел в меню.\n\n";
-        labelWelcome.Click += labelWelcome_Click;
         // 
         // MainForm
         // 
