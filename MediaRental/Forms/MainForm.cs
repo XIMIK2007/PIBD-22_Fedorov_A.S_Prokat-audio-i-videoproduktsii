@@ -22,11 +22,6 @@ public partial class MainForm : Form
     private void menuRentals_Click(object? sender, EventArgs e) => OpenForm<RentalsForm>();
     private void menuRentalReturns_Click(object? sender, EventArgs e) => OpenForm<RentalReturnsForm>();
 
-    private void labelWelcome_Click(object sender, EventArgs e)
-    {
-
-    }
-
     private void OpenForm<T>() where T : Form => FormTools.Try(this, () =>
     {
         using var form = _container.Resolve<T>();
