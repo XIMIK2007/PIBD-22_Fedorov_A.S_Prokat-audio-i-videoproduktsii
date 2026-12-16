@@ -12,6 +12,9 @@ public static class ContainerConfig
     {
         IUnityContainer container = new UnityContainer();
         container.RegisterType<DataContext>();
+        container.RegisterType<MediaRental.Reports.ReferenceReport>();
+        container.RegisterType<MediaRental.Reports.OperationsReport>();
+        container.RegisterType<MediaRental.Reports.RentalChartReport>();
         container.RegisterFactory<Func<DataContext>>(c => () => c.Resolve<DataContext>());
         container.RegisterInstance<ILogger>(logger);
         container.RegisterType<IProductRepository, ProductRepository>();

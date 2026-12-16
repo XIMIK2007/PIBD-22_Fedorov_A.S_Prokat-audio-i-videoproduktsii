@@ -11,6 +11,12 @@ MediaRental/Properties/launchSettings.json
 *.userosscache
 *.sln.docstates
 *.env
+ReportsOutput/
+ReferenceReport_*.docx
+OperationsReport_*.xlsx
+RentalChartReport_*.pdf
+~$*.docx
+~$*.xlsx
 appsettings.local.json
 
 # User-specific files (MonoDevelop/Xamarin Studio)
